@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Generated files (do not commit these – regenerate with scripts)
+*.db
+output_sql.csv
+output_pandas.csv
